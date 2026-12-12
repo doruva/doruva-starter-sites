@@ -1,0 +1,356 @@
+{
+    "version": 1,
+    "demos": [
+        {
+            "slug": "kerte",
+            "title": "Kerte — Danışmanlık",
+            "name": "Kerte Partners",
+            "category": "kurumsal",
+            "variation": "kerte",
+            "description": "Yönetim danışmanlığı için amiral gemisi kurumsal site: özel logo ve müşteri logoları, renk derecelendirmesi yapılmış İstanbul fotoğrafları, hizmet ve vaka detayları, 6 makale, yapılandırılmış veri.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 13,
+                "posts": 6,
+                "images": 33
+            },
+            "assets": {
+                "file": "kerte.zip",
+                "size": 4762818,
+                "sha256": "1c2dd6782ac81cf940ccdd2025f3aec349c882e4d3fafd896c839c02f1849ad3",
+                "files": 33
+            },
+            "previews": {
+                "full": "previews/kerte-full.webp",
+                "mobile": "previews/kerte-mobile.webp"
+            }
+        },
+        {
+            "slug": "aheste",
+            "title": "Aheste — Sağlık",
+            "name": "Aheste Tıp Merkezi",
+            "category": "saglik",
+            "variation": "aheste",
+            "description": "Poliklinik ve tıp merkezleri için amiral gemisi sağlık sitesi: özel logo ve kurgusal sigorta logoları, tek seriden renk derecelendirmesi yapılmış fotoğraflar, bölüm detayları, hekim profilleri, şeffaf fiyatlı check-up karşılaştırması, hekim onaylı sağlık yazıları ve tıbbi yapılandırılmış veri.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 13,
+                "posts": 5,
+                "images": 34
+            },
+            "assets": {
+                "file": "aheste.zip",
+                "size": 3870611,
+                "sha256": "17daf7b9fce7bb5310eee5c7e0adbf7e95be688808da446f7e2af402d26a3d5d",
+                "files": 34
+            },
+            "previews": {
+                "full": "previews/aheste-full.webp",
+                "mobile": "previews/aheste-mobile.webp"
+            }
+        },
+        {
+            "slug": "zivana",
+            "title": "Zıvana — Mobilya",
+            "name": "Zıvana Atölye",
+            "category": "mobilya",
+            "variation": "zivana",
+            "description": "Masif ahşap mobilya atölyeleri ve showroom’lar için amiral gemisi site: özel logo ve kurgusal proje ve basın logoları, tek ışıkla renk derecelendirmesi yapılmış fotoğraflar, 4 koleksiyon ve 6 ürün katalog sayfası (ikinci açı, yüzey örnekleri, ölçülü çizim), malzeme ve zanaat, projeler, showroom, 5 yazı ve FurnitureStore / Product yapılandırılmış verisi.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 19,
+                "posts": 5,
+                "images": 54
+            },
+            "assets": {
+                "file": "zivana.zip",
+                "size": 9224079,
+                "sha256": "fbdbbf161f889938a2295660ebefa9b309c09a25f172a4b2dd2109807253fe9e",
+                "files": 54
+            },
+            "previews": {
+                "full": "previews/zivana-full.webp",
+                "mobile": "previews/zivana-mobile.webp"
+            }
+        },
+        {
+            "slug": "mesnet",
+            "title": "Mesnet — Mühendislik",
+            "name": "Mesnet Mühendislik",
+            "category": "muhendislik",
+            "variation": "mesnet",
+            "description": "Mühendislik, EPC ve sanayi şirketleri için amiral gemisi site: özel logo ve kurgusal işveren logoları, tek grade ile işlenmiş saha ve tesis fotoğrafları, yetkinlik ve proje teknik dosyaları, süzülebilir proje listesi, İSG gösterge paneli, belgeler, iş ilanları, yatırımcı ve basın sayfası, çizilmiş ofis haritası ve yapılandırılmış veri.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 20,
+                "posts": 5,
+                "images": 46
+            },
+            "assets": {
+                "file": "mesnet.zip",
+                "size": 8890267,
+                "sha256": "3003e17a9df53010b8513354de46cf5b674d03731c3225744169f54d72ef7c7e",
+                "files": 46
+            },
+            "previews": {
+                "full": "previews/mesnet-full.webp",
+                "mobile": "previews/mesnet-mobile.webp"
+            }
+        },
+        {
+            "slug": "hasiye",
+            "title": "Haşiye — Dergi",
+            "name": "Haşiye Dergi",
+            "category": "blog",
+            "variation": "hasiye",
+            "description": "Bağımsız dergiler ve editoryal bloglar için amiral gemisi site: yıldızlı logo ve kurgusal iş birliği logoları, tek baskı tonunda işlenmiş fotoğraflar ve mürekkep portreler, kapak hikâyeli ön sayfa, “bu sayıda” içindekiler, karışık boyutlu yazı ızgarası, kenar notları, sayı arşivi kapakları, yazar sayfaları, bülten ve yapılandırılmış veri.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 13,
+                "posts": 12,
+                "images": 49
+            },
+            "assets": {
+                "file": "hasiye.zip",
+                "size": 8985203,
+                "sha256": "91dd843c8a9b545f869bd4c84521813fa86a9e5f307527f7227b68e5a304ea98",
+                "files": 49
+            },
+            "previews": {
+                "full": "previews/hasiye-full.webp",
+                "mobile": "previews/hasiye-mobile.webp"
+            }
+        },
+        {
+            "slug": "mevsimlik",
+            "title": "Mevsimlik — Kişisel blog",
+            "name": "Mevsimlik",
+            "category": "blog",
+            "variation": "mevsimlik",
+            "description": "Kişisel bloglar için amiral gemisi site: zeytin taneli el yazısı logo ve kurgusal basın logoları, tek ışıkla işlenmiş Ege fotoğrafları, defter kâğıdı ve kırmızı kalem notları, “şu sıralar” sayfası, çizilmiş kapaklı okuma listesi, yıllara göre arşiv zaman çizelgesi, seriler, kısa notlar, foto günlük ve yapılandırılmış veri.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 11,
+                "posts": 13,
+                "images": 34
+            },
+            "assets": {
+                "file": "mevsimlik.zip",
+                "size": 4848710,
+                "sha256": "f6a921865fde92badccbae7d862090cfcd78cb9468cc5efa57734682db541c3e",
+                "files": 37
+            },
+            "previews": {
+                "full": "previews/mevsimlik-full.webp",
+                "mobile": "previews/mevsimlik-mobile.webp"
+            }
+        },
+        {
+            "slug": "hamle",
+            "title": "Hamle — Kreatif ajans",
+            "name": "Hamle",
+            "category": "kreatif",
+            "variation": "hamle",
+            "description": "Marka ve dijital ajanslar için amiral gemisi site: eğik çizgili özel logo ve kurgusal müşteri logoları, dev tipografi ve dönen başlık, hover’da ikinci kare gösteren süzülebilir iş ızgarası, kayan bantlar, kare kare akan vaka sekansları, 4 vaka sayfası ve künyeleri, çizilmiş ödül işaretleri, ekip, kariyer, jurnal ve yapılandırılmış veri.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 13,
+                "posts": 5,
+                "images": 34
+            },
+            "assets": {
+                "file": "hamle.zip",
+                "size": 2396664,
+                "sha256": "5474e3a607d4ceb33f450092276248935c9984c8b6235a95b8a59519b29daf6a",
+                "files": 37
+            },
+            "previews": {
+                "full": "previews/hamle-full.webp",
+                "mobile": "previews/hamle-mobile.webp"
+            }
+        },
+        {
+            "slug": "revak",
+            "title": "Revak — Mimarlık",
+            "name": "Revak Mimarlık",
+            "category": "mimarlik",
+            "variation": "revak",
+            "description": "Mimarlık ve kentsel tasarım ofisleri için amiral gemisi site: revak biçimli özel logo ve kurgusal işveren logoları, geniş boşluklu galeri düzeni, elle çizilmiş gibi duran plan ve kesitler (sekmeli çizim görüntüleyici, ölçek çubuğu, kuzey oku), süzülebilir proje dizini, malzeme paleti, 5 proje sayfası, ofis, insanlar, yarışmalar, araştırma, basın, kariyer ve yapılandırılmış veri.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 16,
+                "posts": 5,
+                "images": 33
+            },
+            "assets": {
+                "file": "revak.zip",
+                "size": 3055169,
+                "sha256": "0131e3e7174100f7472e915268a142804a5e0c4e864e513f6bba6cdd0f5df385",
+                "files": 33
+            },
+            "previews": {
+                "full": "previews/revak-full.webp",
+                "mobile": "previews/revak-mobile.webp"
+            }
+        },
+        {
+            "slug": "cira",
+            "title": "Çıra — Restoran",
+            "name": "Çıra",
+            "category": "restoran",
+            "variation": "cira",
+            "description": "Restoran, meyhane ve ocakbaşları için amiral gemisi site: özel logo ve kurgusal basın logoları, akşam ışığında işlenmiş yemek fotoğrafları, alacakaranlıktan geceye koyulaşan ana sayfa, basılı menü gibi okunan menü (fiyat, diyet ve alerjen işaretleri), içki listesi, tadım menüsü, üretici haritası, tadım geceleri, davetler, WhatsApp’a mesaj yazan rezervasyon formu, telefonda yapışkan rezervasyon çubuğu ve yapılandırılmış veri.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 13,
+                "posts": 5,
+                "images": 35
+            },
+            "assets": {
+                "file": "cira.zip",
+                "size": 2850940,
+                "sha256": "6b635434a7efdf42dff379b646c33dfd8a84b2181779372c67f5977cc1165849",
+                "files": 35
+            },
+            "previews": {
+                "full": "previews/cira-full.webp",
+                "mobile": "previews/cira-mobile.webp"
+            }
+        },
+        {
+            "slug": "argac",
+            "title": "Argaç — Moda",
+            "name": "Argaç",
+            "category": "moda",
+            "variation": "argac",
+            "description": "Bağımsız moda markaları için amiral gemisi site: özel logo ve kurgusal basın ve mağaza logoları, aynı mankenlerle iki kampanya çekimi, büyük Didone başlıklar ve asimetrik editoryal ızgara, lookbook görüntüleyici, kumaş, kalıp ve bakım anlatan ürün sayfaları, cm/inç geçişli beden tablosu, izlenebilirlik paneli, satış noktaları, WhatsApp’a yazan prova formu ve yapılandırılmış veri.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 18,
+                "posts": 5,
+                "images": 38
+            },
+            "assets": {
+                "file": "argac.zip",
+                "size": 3588512,
+                "sha256": "29f9be9e4371a26eab10971dd76f6ef8d4d00e7382c837d8e2f1295ff977005a",
+                "files": 38
+            },
+            "previews": {
+                "full": "previews/argac-full.webp",
+                "mobile": "previews/argac-mobile.webp"
+            }
+        },
+        {
+            "slug": "ayar",
+            "title": "Ayar — SaaS / Teknoloji",
+            "name": "Ayar",
+            "category": "teknoloji",
+            "variation": "ayar",
+            "description": "B2B yazılım ürünleri için amiral gemisi site: özel logo ve 8 kurgusal müşteri logosu, SVG olarak çizilmiş ürün ekranları, sekmeli ürün turu, JavaScript’siz aylık/yıllık geçişli fiyat tablosu ve özellik karşılaştırması, süzülebilir entegrasyonlar, sürüm notları, erişilebilirlik şeridi, güvenlik ve KVKK, iki müşteri hikâyesi, kariyer, WhatsApp’a yazan demo formu ve yapılandırılmış veri.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 15,
+                "posts": 5,
+                "images": 24
+            },
+            "assets": {
+                "file": "ayar.zip",
+                "size": 1211203,
+                "sha256": "fcc35041acb7746d37885e7114bdf4483de1b539f50533a65edbe1e42ba24faa",
+                "files": 24
+            },
+            "previews": {
+                "full": "previews/ayar-full.webp",
+                "mobile": "previews/ayar-mobile.webp"
+            }
+        },
+        {
+            "slug": "pus",
+            "title": "Pus — Fotoğraf portfolyosu",
+            "name": "Pus",
+            "category": "portfolyo",
+            "variation": "pus",
+            "description": "Fotoğrafçılar ve stüdyolar için amiral gemisi portfolyo: dört seri, tam ekran izleyici (ok tuşları ve Esc) ve JavaScript’siz temas baskısı görünümü, yağlı kalem işaretli temas baskıları, edisyon tablolu baskı satışı (WhatsApp’tan soru, ödeme yok), görevlendirme paketleri ve lisanslar, sergiler ve ödüller, 8 kurgusal müşteri ve yayın logosu, Person, ImageGallery, Product/Offer ve Service yapılandırılmış verisi.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 13,
+                "posts": 5,
+                "images": 41
+            },
+            "assets": {
+                "file": "pus.zip",
+                "size": 4479997,
+                "sha256": "6d23fa0f5b0a8b9ad4e70de3cd4c36ba533fe41915fa55adbcb478791c227866",
+                "files": 41
+            },
+            "previews": {
+                "full": "previews/pus-full.webp",
+                "mobile": "previews/pus-mobile.webp"
+            }
+        },
+        {
+            "slug": "civil",
+            "title": "Cıvıl — İçerik üretici",
+            "name": "Cıvıl",
+            "category": "icerik-uretici",
+            "variation": "civil",
+            "description": "İçerik üreticiler ve influencer’lar için amiral gemisi site: beyaz ve ferah bir zemin, gül kurusundan mercana tek bir imza renk geçişi, organik çerçeveli fotoğraflar ve üzerlerinde istatistik çipleri, platform başına takipçi şeridi, sessiz başlayan dikey video rayı, akış ızgarası ve ışık kutusu, kopyala düğmeli indirim kodları, medya kiti ilerleme çubukları, ayrı link-in-bio sayfası, dört seri sayfası, WhatsApp’a yazan brief formu; Person, ProfilePage, VideoObject, Recipe ve HowTo yapılandırılmış verisi.",
+            "featured": true,
+            "requires": [
+                "doruva-blocks"
+            ],
+            "counts": {
+                "pages": 14,
+                "posts": 5,
+                "images": 41
+            },
+            "assets": {
+                "file": "civil.zip",
+                "size": 5673380,
+                "sha256": "a38137185c78a89a862c1737f610caa9a6a8db0d256235faa853fc74d7557bf6",
+                "files": 41
+            },
+            "previews": {
+                "full": "previews/civil-full.webp",
+                "mobile": "previews/civil-mobile.webp"
+            }
+        }
+    ]
+}

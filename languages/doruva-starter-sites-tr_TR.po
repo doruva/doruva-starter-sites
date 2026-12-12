@@ -1,0 +1,637 @@
+# Copyright (C) 2026 Doruva
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Doruva Starter Sites 3.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doruva-starter-sites\n"
+"POT-Creation-Date: 2026-11-18T10:54:01+00:00\n"
+"PO-Revision-Date: 2026-11-18 12:00+0300\n"
+"Last-Translator: Doruva\n"
+"Language-Team: Türkçe\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: doruva-starter-sites\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: doruva-starter-sites.php includes/class-admin.php:132
+msgid "Doruva Starter Sites"
+msgstr "Doruva Starter Sites"
+
+#. Plugin URI of the plugin
+#: doruva-starter-sites.php
+msgid "https://doruva.com/en/products/wordpress-plugins/doruva-starter-sites/"
+msgstr ""
+"https://doruva.com/urunler/wordpress-eklentileri/doruva-starter-sites/"
+
+#. Description of the plugin
+#: doruva-starter-sites.php
+msgid ""
+"One-click starter sites for the Doruva Thema block theme: pages, posts, "
+"menus, images and the matching style variation — with a clean undo."
+msgstr ""
+"Doruva Thema blok teması için tek tıkla hazır siteler: sayfalar, yazılar, "
+"menüler, görseller ve eşleşen stil varyasyonu — temiz bir geri alma "
+"seçeneğiyle."
+
+#. Author of the plugin
+#: doruva-starter-sites.php
+msgid "Doruva"
+msgstr "Doruva"
+
+#. Author URI of the plugin
+#: doruva-starter-sites.php
+msgid "https://doruva.com"
+msgstr "https://doruva.com"
+
+#: includes/class-admin.php:47 includes/class-admin.php:48
+#: includes/class-admin.php:62 includes/class-admin.php:127
+msgid "Starter Sites"
+msgstr "Hazır Siteler"
+
+#: includes/class-admin.php:133
+msgid "Complete websites for Doruva Thema, imported in about a minute."
+msgstr ""
+"Doruva Thema için eksiksiz web siteleri, yaklaşık bir dakikada içe "
+"aktarılır."
+
+#: includes/class-admin.php:139
+msgid "Starter Sites needs JavaScript to run the import."
+msgstr "Hazır Siteler, içe aktarmayı çalıştırmak için JavaScript gerektirir."
+
+#: includes/class-admin.php:140
+msgid "Loading starter sites…"
+msgstr "Hazır siteler yükleniyor…"
+
+#: includes/class-assets.php:152
+msgid "The demo media are not ready yet."
+msgstr "Demo medyası henüz hazır değil."
+
+#: includes/class-assets.php:171
+msgid "Using the media folder given on the command line."
+msgstr "Komut satırında verilen medya klasörü kullanılıyor."
+
+#: includes/class-assets.php:174
+msgid "Media pack from the command line verified and unpacked."
+msgstr "Komut satırında verilen medya paketi doğrulandı ve açıldı."
+
+#. translators: %s: file path.
+#: includes/class-assets.php:177
+#, php-format
+msgid "No media pack was found at %s."
+msgstr "%s konumunda medya paketi bulunamadı."
+
+#: includes/class-assets.php:182
+msgid "Using the images inside the demo pack."
+msgstr "Demo paketindeki görseller kullanılıyor."
+
+#: includes/class-assets.php:188
+msgid "Using the local media folder; nothing was downloaded."
+msgstr "Yerel medya klasörü kullanılıyor; hiçbir şey indirilmedi."
+
+#: includes/class-assets.php:191
+msgid "Local media pack verified and unpacked; nothing was downloaded."
+msgstr "Yerel medya paketi doğrulandı ve açıldı; hiçbir şey indirilmedi."
+
+#: includes/class-assets.php:195
+msgid "This starter site has no media pack."
+msgstr "Bu hazır sitenin medya paketi yok."
+
+#. translators: 1: zip file name, 2: folder.
+#: includes/class-assets.php:209
+#, php-format
+msgid "Downloading is turned off. Put %1$s into %2$s and try again."
+msgstr "İndirme kapalı. %1$s dosyasını %2$s klasörüne koyup yeniden deneyin."
+
+#: includes/class-assets.php:216
+msgid "The media pack address is not valid."
+msgstr "Medya paketinin adresi geçerli değil."
+
+#. translators: 1: URL, 2: error message, 3: zip file name.
+#: includes/class-assets.php:231
+#, php-format
+msgid ""
+"The photos and videos could not be downloaded from %1$s (%2$s). Check the "
+"connection and try again. Without internet access, put %3$s into wp-"
+"content/uploads/doruva-demo-assets/."
+msgstr ""
+"Fotoğraf ve videolar %1$s adresinden indirilemedi (%2$s). Bağlantıyı kontrol"
+" edip yeniden deneyin. İnternet erişimi yoksa %3$s dosyasını wp-"
+"content/uploads/doruva-demo-assets/ klasörüne koyun."
+
+#: includes/class-assets.php:239
+msgid "Media pack downloaded, verified and unpacked."
+msgstr "Medya paketi indirildi, doğrulandı ve açıldı."
+
+#: includes/class-assets.php:256
+msgid "The demo media folder could not be found."
+msgstr "Demo medya klasörü bulunamadı."
+
+#: includes/class-assets.php:286 includes/class-assets.php:291
+#: includes/class-importer.php:267
+msgid "Could not access the file system."
+msgstr "Dosya sistemine erişilemedi."
+
+#. translators: %s: error message.
+#: includes/class-assets.php:301
+#, php-format
+msgid "The media pack could not be unpacked: %s"
+msgstr "Medya paketi açılamadı: %s"
+
+#: includes/class-assets.php:307
+msgid "The media pack does not contain an images folder."
+msgstr "Medya paketinde images klasörü yok."
+
+#: includes/class-assets.php:326
+msgid "The media pack has no checksum to verify against."
+msgstr "Medya paketini doğrulamak için bir sağlama değeri (checksum) yok."
+
+#. translators: %s: zip file name.
+#: includes/class-assets.php:334
+#, php-format
+msgid ""
+"The media pack %s is damaged or belongs to a different plugin version "
+"(checksum mismatch). Update the plugin, or replace the file, and try again."
+msgstr ""
+"%s medya paketi bozuk ya da başka bir eklenti sürümüne ait (sağlama değeri "
+"uyuşmuyor). Eklentiyi güncelleyin veya dosyayı değiştirip yeniden deneyin."
+
+#: includes/class-demos.php:29
+msgid "Corporate"
+msgstr "Kurumsal"
+
+#: includes/class-demos.php:30
+msgid "Engineering & industry"
+msgstr "Mühendislik ve sanayi"
+
+#: includes/class-demos.php:31
+msgid "Furniture"
+msgstr "Mobilya"
+
+#: includes/class-demos.php:32
+msgid "Health"
+msgstr "Sağlık"
+
+#: includes/class-demos.php:33
+msgid "Blog"
+msgstr "Blog"
+
+#: includes/class-demos.php:34
+msgid "Creative"
+msgstr "Kreatif"
+
+#: includes/class-demos.php:35
+msgid "Architecture"
+msgstr "Mimarlık"
+
+#: includes/class-demos.php:36
+msgid "Restaurant"
+msgstr "Restoran"
+
+#: includes/class-demos.php:37
+msgid "Fashion"
+msgstr "Moda"
+
+#: includes/class-demos.php:38
+msgid "Technology"
+msgstr "Teknoloji"
+
+#: includes/class-demos.php:39
+msgid "Portfolio"
+msgstr "Portfolyo"
+
+#: includes/class-demos.php:40
+msgid "Influencer & content creator"
+msgstr "Influencer ve içerik üretici"
+
+#: includes/class-demos.php:133
+msgid "The data for this starter site could not be found."
+msgstr "Bu hazır sitenin verileri bulunamadı."
+
+#: includes/class-demos.php:149
+msgid "The starter site data is damaged."
+msgstr "Hazır site verileri bozuk."
+
+#: includes/class-importer.php:30
+msgid "Getting the photos and videos"
+msgstr "Fotoğraf ve videolar alınıyor"
+
+#: includes/class-importer.php:31
+msgid "Preparing the theme"
+msgstr "Tema hazırlanıyor"
+
+#: includes/class-importer.php:32
+msgid "Applying the style variation"
+msgstr "Stil varyasyonu uygulanıyor"
+
+#: includes/class-importer.php:33
+msgid "Importing images"
+msgstr "Görseller içe aktarılıyor"
+
+#: includes/class-importer.php:34
+msgid "Creating pages and posts"
+msgstr "Sayfalar ve yazılar oluşturuluyor"
+
+#: includes/class-importer.php:35
+msgid "Setting up menus, header and footer"
+msgstr "Menüler, üst ve alt bilgi ayarlanıyor"
+
+#: includes/class-importer.php:36
+msgid "Configuring search engine data"
+msgstr "Arama motoru verileri yapılandırılıyor"
+
+#: includes/class-importer.php:37
+msgid "Finishing"
+msgstr "Tamamlanıyor"
+
+#: includes/class-importer.php:59
+msgid "Unknown import step."
+msgstr "Bilinmeyen içe aktarma adımı."
+
+#: includes/class-importer.php:136
+msgid ""
+"Doruva Thema is not installed. Install the theme from Appearance → Themes "
+"first."
+msgstr ""
+"Doruva Thema kurulu değil. Önce Görünüm → Temalar bölümünden temayı kurun."
+
+#: includes/class-importer.php:173
+msgid "Theme is active."
+msgstr "Tema etkin."
+
+#. translators: %s: style variation name.
+#: includes/class-importer.php:229
+#, php-format
+msgid "Style “%s” applied."
+msgstr "“%s” stili uygulandı."
+
+#. translators: %s: file name.
+#: includes/class-importer.php:280
+#, php-format
+msgid "The media pack is missing %s."
+msgstr "Medya paketinde %s eksik."
+
+#: includes/class-importer.php:284
+msgid "An image could not be copied."
+msgstr "Bir görsel kopyalanamadı."
+
+#. translators: 1: images done, 2: total images.
+#: includes/class-importer.php:316
+#, php-format
+msgid "Imported %1$d of %2$d images."
+msgstr "%2$d görselin %1$d tanesi içe aktarıldı."
+
+#. translators: 1: number of pages, 2: number of posts.
+#: includes/class-importer.php:508
+#, php-format
+msgid "Created %1$d pages and %2$d posts."
+msgstr "%1$d sayfa ve %2$d yazı oluşturuldu."
+
+#: includes/class-importer.php:599
+msgid "Menus, header, footer and homepage are set."
+msgstr "Menüler, üst bilgi, alt bilgi ve ana sayfa ayarlandı."
+
+#: includes/class-importer.php:626
+msgid "Your starter site is ready."
+msgstr "Hazır siteniz kullanıma hazır."
+
+#. translators: %s: plugin slug.
+#: includes/class-importer.php:742
+#, php-format
+msgid ""
+"This starter site needs the “%s” plugin. Install it from Plugins → Add New, "
+"then start the import again."
+msgstr ""
+"Bu hazır site için “%s” eklentisi gerekiyor. Eklentiler → Yeni ekle "
+"bölümünden kurun ve içe aktarmayı yeniden başlatın."
+
+#: includes/class-importer.php:746
+msgid "You are not allowed to activate the plugins this starter site needs."
+msgstr ""
+"Bu hazır sitenin ihtiyaç duyduğu eklentileri etkinleştirme yetkiniz yok."
+
+#: includes/class-importer.php:853
+msgid "Doruva SEO is not active; search engine data skipped."
+msgstr "Doruva SEO etkin değil; arama motoru verileri atlandı."
+
+#. translators: %d: number of schema templates.
+#: includes/class-importer.php:924
+#, php-format
+msgid "Organisation details and %d schema templates configured in Doruva SEO."
+msgstr "Kurum bilgileri ve %d şema şablonu Doruva SEO’da yapılandırıldı."
+
+#: includes/class-rest.php:124
+msgid "Unknown starter site."
+msgstr "Bilinmeyen hazır site."
+
+#. translators: %s: demo name
+#: assets/admin.js:90
+#, js-format
+msgid "Imported: %s"
+msgstr "İçe aktarıldı: %s"
+
+#: assets/admin.js:90
+msgid "Demo content present"
+msgstr "Demo içeriği mevcut"
+
+#: assets/admin.js:92 assets/admin.js:407
+msgid "Remove imported content"
+msgstr "İçe aktarılan içeriği kaldır"
+
+#: assets/admin.js:94
+msgid "No demo content imported"
+msgstr "Demo içeriği içe aktarılmadı"
+
+#: assets/admin.js:106
+msgid "Doruva Thema is not installed. The starter sites are built for it."
+msgstr "Doruva Thema kurulu değil. Hazır siteler bu tema için tasarlandı."
+
+#: assets/admin.js:106
+msgid "Install the theme"
+msgstr "Temayı kur"
+
+#: assets/admin.js:111
+msgid "Filter by category"
+msgstr "Kategoriye göre süz"
+
+#: assets/admin.js:112
+msgid "All"
+msgstr "Tümü"
+
+#: assets/admin.js:137
+msgid ""
+"Each starter site sets the matching style variation, creates its pages, "
+"posts and menus, and imports optimised images."
+msgstr ""
+"Her hazır site eşleşen stil varyasyonunu uygular; sayfalarını, yazılarını ve"
+" menülerini oluşturur, optimize edilmiş görsellerini içe aktarır."
+
+#. translators: %d: number of pages
+#: assets/admin.js:156
+#, js-format
+msgid "%d pages"
+msgstr "%d sayfa"
+
+#. translators: %d: number of posts
+#: assets/admin.js:159
+#, js-format
+msgid "%d posts"
+msgstr "%d yazı"
+
+#. translators: %d: number of images
+#: assets/admin.js:162
+#, js-format
+msgid "%d images"
+msgstr "%d görsel"
+
+#. translators: %s: demo name
+#: assets/admin.js:167
+#, js-format
+msgid "Preview %s"
+msgstr "%s önizlemesi"
+
+#: assets/admin.js:169
+msgid "Imported"
+msgstr "İçe aktarıldı"
+
+#: assets/admin.js:180
+msgid "Preview"
+msgstr "Önizle"
+
+#: assets/admin.js:183 assets/admin.js:253
+msgid "Import"
+msgstr "İçe aktar"
+
+#: assets/admin.js:206 assets/admin.js:386
+msgid "Close"
+msgstr "Kapat"
+
+#: assets/admin.js:215
+msgid "Scrollable page preview"
+msgstr "Kaydırılabilir sayfa önizlemesi"
+
+#. translators: %s: demo name
+#: assets/admin.js:221
+#, js-format
+msgid "Full-page preview of %s"
+msgstr "%s için tam sayfa önizleme"
+
+#: assets/admin.js:226
+msgid "The full-page preview could not be loaded; showing the thumbnail."
+msgstr "Tam sayfa önizleme yüklenemedi; küçük görsel gösteriliyor."
+
+#: assets/admin.js:232
+msgid "Device"
+msgstr "Cihaz"
+
+#: assets/admin.js:233
+msgid "Desktop"
+msgstr "Masaüstü"
+
+#: assets/admin.js:233
+msgid "Mobile"
+msgstr "Mobil"
+
+#: assets/admin.js:249
+msgid "Live demo"
+msgstr "Canlı demo"
+
+#: assets/admin.js:270
+msgid "Import progress"
+msgstr "İçe aktarma ilerlemesi"
+
+#: assets/admin.js:272
+msgid "Start import"
+msgstr "İçe aktarmayı başlat"
+
+#: assets/admin.js:273
+msgid "Cancel"
+msgstr "Vazgeç"
+
+#: assets/admin.js:277
+msgid "The import will:"
+msgstr "İçe aktarma şunları yapar:"
+
+#: assets/admin.js:279
+msgid "activate Doruva Thema and apply this style variation,"
+msgstr "Doruva Thema’yı etkinleştirir ve bu stil varyasyonunu uygular,"
+
+#: assets/admin.js:280
+msgid "create pages, blog posts, categories and the navigation menu,"
+msgstr ""
+"sayfaları, blog yazılarını, kategorileri ve gezinme menüsünü oluşturur,"
+
+#: assets/admin.js:281
+msgid "add the photos and videos to your media library,"
+msgstr "fotoğraf ve videoları ortam kütüphanenize ekler,"
+
+#: assets/admin.js:282
+msgid "set the site title, logo, homepage and posts page."
+msgstr "site başlığını, logoyu, ana sayfayı ve yazılar sayfasını ayarlar."
+
+#: assets/admin.js:285
+msgid ""
+"The photos and videos are taken from the media pack in wp-"
+"content/uploads/doruva-demo-assets/; nothing is downloaded."
+msgstr ""
+"Fotoğraf ve videolar wp-content/uploads/doruva-demo-assets/ klasöründeki "
+"medya paketinden alınır; hiçbir şey indirilmez."
+
+#. translators: 1: download size, 2: host name
+#: assets/admin.js:286
+#, js-format
+msgid ""
+"The photos and videos (%1$s) are downloaded from %2$s when you click Start "
+"import. Only the file is requested; no personal data is sent."
+msgstr ""
+"Fotoğraf ve videolar (%1$s), “İçe aktarmayı başlat”a tıkladığınızda %2$s "
+"adresinden indirilir. Yalnızca dosya istenir; hiçbir kişisel veri "
+"gönderilmez."
+
+#: assets/admin.js:287
+msgid ""
+"Your existing posts and pages are not changed. Everything the importer "
+"creates is tracked and can be removed again."
+msgstr ""
+"Mevcut yazılarınız ve sayfalarınız değiştirilmez. İçe aktarıcının "
+"oluşturduğu her şey kaydedilir ve yeniden kaldırılabilir."
+
+#: assets/admin.js:288
+msgid "Remove previously imported demo content first"
+msgstr "Önce daha önce içe aktarılan demo içeriğini kaldır"
+
+#: assets/admin.js:288
+msgid ""
+"Only removes items created by this plugin. Recommended when switching demos."
+msgstr ""
+"Yalnızca bu eklentinin oluşturduğu öğeleri kaldırır. Demo değiştirirken "
+"önerilir."
+
+#: assets/admin.js:293
+msgid "Import starter site"
+msgstr "Hazır siteyi içe aktar"
+
+#: assets/admin.js:333 assets/admin.js:349
+msgid "Importing… please keep this window open."
+msgstr "İçe aktarılıyor… lütfen bu pencereyi kapatmayın."
+
+#: assets/admin.js:338
+msgid "Try again"
+msgstr "Yeniden dene"
+
+#: assets/admin.js:358
+msgid "Unpacking the local media pack…"
+msgstr "Yerel medya paketi açılıyor…"
+
+#. translators: %s: download size
+#: assets/admin.js:359
+#, js-format
+msgid "Downloading %s… this can take a minute."
+msgstr "%s indiriliyor… bu bir dakika sürebilir."
+
+#: assets/admin.js:380 assets/admin.js:438
+msgid "Something went wrong."
+msgstr "Bir şeyler ters gitti."
+
+#: assets/admin.js:382
+msgid ""
+"Nothing on your site was changed. Fix the problem above and click Try again."
+msgstr ""
+"Sitenizde hiçbir şey değişmedi. Yukarıdaki sorunu giderip “Yeniden dene”ye "
+"tıklayın."
+
+#: assets/admin.js:383
+msgid ""
+"The import stopped. Click Try again to continue from this step, or close "
+"this window and remove the imported content."
+msgstr ""
+"İçe aktarma durdu. Bu adımdan devam etmek için “Yeniden dene”ye tıklayın ya "
+"da pencereyi kapatıp içe aktarılan içeriği kaldırın."
+
+#: assets/admin.js:396
+msgid "Done! Your new site is ready."
+msgstr "Tamamlandı! Yeni siteniz hazır."
+
+#: assets/admin.js:399
+msgid "Customize in the Site Editor"
+msgstr "Site Düzenleyici’de özelleştir"
+
+#: assets/admin.js:400
+msgid "View your site"
+msgstr "Sitenizi görüntüleyin"
+
+#: assets/admin.js:408
+msgid "Keep it"
+msgstr "Kalsın"
+
+#: assets/admin.js:411
+msgid "Remove imported demo content?"
+msgstr "İçe aktarılan demo içeriği kaldırılsın mı?"
+
+#. translators: %d: number of items
+#: assets/admin.js:413
+#, js-format
+msgid ""
+"%d items created by the importer (pages, posts, images, menus, header and "
+"footer) will be permanently deleted. Site title, homepage and logo settings "
+"are restored. Content you created yourself is not touched."
+msgstr ""
+"İçe aktarıcının oluşturduğu %d öğe (sayfalar, yazılar, görseller, menüler, "
+"üst ve alt bilgi) kalıcı olarak silinecek. Site başlığı, ana sayfa ve logo "
+"ayarları geri yüklenir. Kendi oluşturduğunuz içeriğe dokunulmaz."
+
+#: assets/admin.js:425
+msgid "Removing…"
+msgstr "Kaldırılıyor…"
+
+#. translators: %d: number of items
+#: assets/admin.js:429
+#, js-format
+msgid "Removed %d items."
+msgstr "%d öğe kaldırıldı."
+
+#: assets/admin.js:460
+msgid "Saving…"
+msgstr "Kaydediliyor…"
+
+#: assets/admin.js:463
+msgid "Saved"
+msgstr "Kaydedildi"
+
+#: assets/admin.js:466
+msgid "Could not save"
+msgstr "Kaydedilemedi"
+
+#: assets/admin.js:478
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: assets/admin.js:480
+msgid "Delete imported demo content when the plugin is deleted"
+msgstr "Eklenti silindiğinde içe aktarılan demo içeriğini de sil"
+
+#: assets/admin.js:480
+msgid ""
+"Off by default: deleting the plugin removes only its settings and tracking "
+"data, and your imported pages stay."
+msgstr ""
+"Varsayılan olarak kapalıdır: eklentiyi silmek yalnızca ayarlarını ve takip "
+"verilerini kaldırır, içe aktarılan sayfalarınız kalır."
+
+#. translators: %s: URL
+#: assets/admin.js:481
+#, js-format
+msgid ""
+"Demo photos and videos are downloaded from %s only when you start an import,"
+" or taken from wp-content/uploads/doruva-demo-assets/ when a pack is there. "
+"They come from Unsplash and Pexels under their free licences (see "
+"demos/CREDITS.md); replace them with your own images before launch."
+msgstr ""
+"Demo fotoğraf ve videoları yalnızca içe aktarmayı başlattığınızda %s "
+"adresinden indirilir; wp-content/uploads/doruva-demo-assets/ klasöründe "
+"paket varsa oradan alınır. Görseller Unsplash ve Pexels’in ücretsiz "
+"lisanslarıyla kullanılır (bkz. demos/CREDITS.md); yayına almadan önce kendi "
+"görsellerinizle değiştirin."
