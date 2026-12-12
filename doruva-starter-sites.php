@@ -3,7 +3,7 @@
  * Plugin Name:       Doruva Starter Sites
  * Plugin URI:        https://doruva.com/en/products/wordpress-plugins/doruva-starter-sites/
  * Description:       One-click starter sites for the Doruva Thema block theme: pages, posts, menus, images and the matching style variation — with a clean undo.
- * Version:           3.1.0
+ * Version:           3.1.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Doruva
@@ -18,7 +18,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'DORUVA_SS_VERSION', '3.1.0' );
+define( 'DORUVA_SS_VERSION', '3.1.1' );
 define( 'DORUVA_SS_FILE', __FILE__ );
 define( 'DORUVA_SS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'DORUVA_SS_URL', plugin_dir_url( __FILE__ ) );

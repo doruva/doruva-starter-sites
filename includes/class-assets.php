@@ -301,12 +301,30 @@ class Assets {
 				sprintf( __( 'The media pack could not be unpacked: %s', 'doruva-starter-sites' ), $result->get_error_message() )
 			);
 		}
+		self::keep_media_only( $target );
 		$dir = is_dir( $target . '/' . $slug . '/images' ) ? $target . '/' . $slug . '/images' : $target . '/images';
 		if ( ! is_dir( $dir ) ) {
 			self::cleanup();
 			return new \WP_Error( 'doruva_ss_bad_pack', __( 'The media pack does not contain an images folder.', 'doruva-starter-sites' ) );
 		}
 		return self::use_dir( $slug, $dir, true, $message );
+	}
+
+	/**
+	 * Deletes every unpacked file that is not an image or a video, so nothing executable
+	 * or server-configuring can remain in the uploads folder, even for a pack that changed.
+	 *
+	 * @param string $dir Unpacked folder.
+	 */
+	private static function keep_media_only( $dir ) {
+		$allowed = array( 'webp', 'png', 'jpg', 'jpeg', 'gif', 'avif', 'mp4', 'webm' );
+		$items   = new \RecursiveIteratorIterator( new \RecursiveDirectoryIterator( $dir, \FilesystemIterator::SKIP_DOTS ), \RecursiveIteratorIterator::CHILD_FIRST );
+		foreach ( $items as $item ) {
+			if ( $item->isLink() || ( $item->isFile() && ! in_array( strtolower( $item->getExtension() ), $allowed, true ) ) ) {
+				wp_delete_file( $item->getPathname() );
+			}
+		}
+		file_put_contents( trailingslashit( $dir ) . 'index.php', "<?php\n// Silence is golden.\n" ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_file_put_contents -- Folder created by this request; WP_Filesystem is already initialised above.
 	}
 
 	/**

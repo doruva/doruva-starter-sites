@@ -2,9 +2,9 @@
 Contributors: doruva
 Tags: starter sites, demo import, block theme, full site editing, templates
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.1.0
+Stable tag: 3.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -100,6 +100,11 @@ The photos are from Unsplash and Pexels and may be used for free under their lic
 3. Import progress.
 
 == Changelog ==
+
+= 3.1.1 =
+* Security: when a demo author's login already belongs to a real user on the site, the demo now creates its own author account (login with a "-<demo>-demo" suffix) instead of adding posts and profile data to the real account.
+* Security: after a media pack is unpacked, every file that is not an image or a video is deleted before anything is imported, and the temporary folder gets an index.php.
+* Tested up to WordPress 7.2.
 
 = 3.1.0 =
 * Cıvıl (content creator) starter site redesigned for Doruva Thema 2.13. The demo now has a photo-collage hero with floating stat chips, a followers-per-platform strip, "what I make" cards, media-kit progress bars, a behind-the-camera band, brand testimonials and a newsletter.

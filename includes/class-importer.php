@@ -769,9 +769,17 @@ class Importer {
 			if ( '' === $login ) {
 				continue;
 			}
+			$key  = $login;
 			$user = get_user_by( 'login', $login );
-			if ( $user ) {
+			// Never write demo content or profile data into a real account that happens to share the demo login.
+			if ( $user && ! get_user_meta( $user->ID, State::META, true ) ) {
+				$login = sanitize_user( $login . '-' . $slug . '-demo', true );
+				$user  = get_user_by( 'login', $login );
+			}
+			if ( $user && get_user_meta( $user->ID, State::META, true ) ) {
 				$id = (int) $user->ID;
+			} elseif ( $user ) {
+				continue;
 			} else {
 				$id = wp_insert_user(
 					array(
@@ -800,7 +808,7 @@ class Importer {
 			if ( ! empty( $author['instagram'] ) ) {
 				update_user_meta( $id, 'doruva_seo_instagram', esc_url_raw( $author['instagram'] ) );
 			}
-			$users[ $login ] = (int) $id;
+			$users[ $key ] = (int) $id;
 		}
 		return $users;
 	}

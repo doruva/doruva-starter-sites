@@ -4,7 +4,7 @@
 
 <p align="center">Import a complete starter site for the Doruva Thema block theme in one click — and remove it again just as cleanly.</p>
 
-<p align="center"><a href="https://github.com/doruva/doruva-starter-sites/releases/latest"><img alt="version 3.1.0" src="https://img.shields.io/badge/version-3.1.0-0e7a57?style=flat-square"></a> <img alt="WordPress 6.4+" src="https://img.shields.io/badge/WordPress-6.4%2B-21759b?style=flat-square"> <img alt="tested up to 7.1" src="https://img.shields.io/badge/tested_up_to-7.1-21759b?style=flat-square"> <img alt="PHP 7.4+" src="https://img.shields.io/badge/PHP-7.4%2B-777bb4?style=flat-square"> <a href="LICENSE"><img alt="license GPLv2+" src="https://img.shields.io/badge/license-GPLv2%2B-0b0f14?style=flat-square"></a></p>
+<p align="center"><a href="https://github.com/doruva/doruva-starter-sites/releases/latest"><img alt="version 3.1.1" src="https://img.shields.io/badge/version-3.1.1-0e7a57?style=flat-square"></a> <img alt="WordPress 6.4+" src="https://img.shields.io/badge/WordPress-6.4%2B-21759b?style=flat-square"> <img alt="tested up to 7.2" src="https://img.shields.io/badge/tested_up_to-7.2-21759b?style=flat-square"> <img alt="PHP 7.4+" src="https://img.shields.io/badge/PHP-7.4%2B-777bb4?style=flat-square"> <a href="LICENSE"><img alt="license GPLv2+" src="https://img.shields.io/badge/license-GPLv2%2B-0b0f14?style=flat-square"></a></p>
 
 <p align="center"><a href="https://github.com/doruva/doruva-starter-sites/releases/latest"><b>Download the latest release</b></a> · <a href="https://doruva.com/en/products/wordpress-plugins/doruva-starter-sites/">Product page</a> · Made by <a href="https://doruva.com">Doruva</a></p>
 
@@ -128,6 +128,12 @@ Every style variation of Doruva Thema has a complete demo site that Doruva Start
 </table>
 
 ## Changelog
+
+### 3.1.1
+
+* Security: when a demo author's login already belongs to a real user on the site, the demo now creates its own author account (login with a "-<demo>-demo" suffix) instead of adding posts and profile data to the real account.
+* Security: after a media pack is unpacked, every file that is not an image or a video is deleted before anything is imported, and the temporary folder gets an index.php.
+* Tested up to WordPress 7.2.
 
 ### 3.1.0
 
